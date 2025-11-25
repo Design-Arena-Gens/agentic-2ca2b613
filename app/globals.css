@@ -1,0 +1,17 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --radius: 0.75rem;
+}
+
+.container {
+  max-width: 1100px;
+}
+
+/* Simple utility */
+.card {
+  @apply bg-white border border-slate-200 rounded-xl shadow-sm;
+}
+
